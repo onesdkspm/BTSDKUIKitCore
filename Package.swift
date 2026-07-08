@@ -16,8 +16,8 @@ let package = Package(
         // ========== Binary Frameworks ==========
         .binaryTarget(
             name: "BTSDKUIKitCore",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/BTSDKUIKitCore/2.0.2/BTSDKUIKitCore.xcframework.zip",
-            checksum: "0dfc958586eda8484fc2277bacca79018c6aed114ccc56f00256951b86d8ffc0"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/BTSDKUIKitCore/2.0.3/BTSDKUIKitCore.xcframework.zip",
+            checksum: "262dd295a751cc35d1a235139036f5f954a7a27179883412c57777d52fb6006c"
         )
     ]
 )
